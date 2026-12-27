@@ -3,6 +3,9 @@ name: Déployer sur GitHub Pages
 on:
   push:
     branches: ["main"]
+  schedule:
+    # Régénère l'aperçu og-preview.png chaque matin pour la fenêtre des 7 prochains jours
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,29 +18,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  validate:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Valider les données JSON
         run: python3 scripts/validate.py
 
+      - name: Installer Playwright (pour og-preview.png)
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install chromium --with-deps
+
+      - name: Générer l'image d'aperçu hebdomadaire (og-preview.png)
+        run: python3 scripts/generate_og.py
+
+      - name: Configurer Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload du site statique
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
   deploy:
-    needs: validate
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Configurer Pages
-        uses: actions/configure-pages@v5
-      - name: Upload du site statique
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "."
       - name: Déployer
         id: deployment
         uses: actions/deploy-pages@v4
