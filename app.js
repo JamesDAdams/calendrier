@@ -16,7 +16,7 @@
   ];
 
   const state = {
-    view: "month", // "month" | "week"
+    view: "week", // "month" | "week"
     cursorDate: new Date(),
     baseData: null,
     sourcesData: null,
@@ -276,7 +276,7 @@
       const gridEnd = addDays(startOfWeekMonday(last), 6);
       return { start: gridStart, end: gridEnd, monthStart: first, monthEnd: last };
     } else {
-      const start = startOfWeekMonday(state.cursorDate);
+      const start = new Date(state.cursorDate.getFullYear(), state.cursorDate.getMonth(), state.cursorDate.getDate());
       const end = addDays(start, 6);
       return { start, end };
     }
@@ -323,14 +323,16 @@
       const m = MONTHS_FR[state.cursorDate.getMonth()];
       el.textContent = `${m} ${state.cursorDate.getFullYear()}`;
     } else {
-      const start = startOfWeekMonday(state.cursorDate);
+      const start = new Date(state.cursorDate.getFullYear(), state.cursorDate.getMonth(), state.cursorDate.getDate());
       const end = addDays(start, 6);
-      const wk = getIsoWeek(start);
       const sameMonth = start.getMonth() === end.getMonth();
+      const sameYear = start.getFullYear() === end.getFullYear();
       const rangeStr = sameMonth
         ? `${start.getDate()} – ${end.getDate()} ${MONTHS_FR_SHORT[end.getMonth()]} ${end.getFullYear()}`
-        : `${start.getDate()} ${MONTHS_FR_SHORT[start.getMonth()]} – ${end.getDate()} ${MONTHS_FR_SHORT[end.getMonth()]} ${end.getFullYear()}`;
-      el.textContent = `Semaine ${wk} · ${rangeStr}`;
+        : sameYear
+          ? `${start.getDate()} ${MONTHS_FR_SHORT[start.getMonth()]} – ${end.getDate()} ${MONTHS_FR_SHORT[end.getMonth()]} ${end.getFullYear()}`
+          : `${start.getDate()} ${MONTHS_FR_SHORT[start.getMonth()]} ${start.getFullYear()} – ${end.getDate()} ${MONTHS_FR_SHORT[end.getMonth()]} ${end.getFullYear()}`;
+      el.textContent = `7 prochains jours · ${rangeStr}`;
     }
   }
 
@@ -491,13 +493,14 @@
     const root = document.getElementById("calendar-root");
     const todayIso = toIso(new Date());
     const { start, end } = getVisibleRange();
-    const wk = getIsoWeek(start);
-    const isEven = wk % 2 === 0;
+    const wkStart = getIsoWeek(start);
+    const wkEnd = getIsoWeek(end);
+    const wkLabel = wkStart === wkEnd ? `S${wkStart}` : `S${wkStart} – S${wkEnd}`;
     const byDate = expandEventsByDate(getFilteredEvents(), toIso(start), toIso(end));
 
     let html = `<div class="week-meta-bar">
-      <span>Semaine ISO <strong>${wk}</strong> ${isEven ? '<span class="parity-badge">paire</span> — collecte bac jaune / végétaux (selon saison)' : '(impaire)'}</span>
-      <span>${isEven ? "Pensez au bac jaune mercredi soir !" : "Ordures ménagères : mardi"}</span>
+      <span>Semaines : <strong>${wkLabel}</strong></span>
+      <span>Jours pairs affichés avec <span class="parity-badge">paire</span></span>
     </div>`;
 
     html += `<div class="week-grid">`;
@@ -505,13 +508,16 @@
       const d = addDays(start, i);
       const iso = toIso(d);
       const isToday = iso === todayIso;
+      const dowIdx = (d.getDay() + 6) % 7;
+      const wk = getIsoWeek(d);
+      const isEven = wk % 2 === 0;
       const list = byDate.get(iso) || [];
 
       html += `<div class="week-col ${isToday ? "today" : ""}">
         <div class="week-col-header">
           <div class="week-day-info">
-            <span class="week-day-name">${DAYS_FR_SHORT[i]}</span>
-            <span class="week-day-num">${d.getDate()} ${MONTHS_FR_SHORT[d.getMonth()]}</span>
+            <span class="week-day-name">${DAYS_FR_SHORT[dowIdx]} · S${wk}${isEven ? ' <span class="parity-badge">paire</span>' : ""}</span>
+            <span class="week-day-num">${isToday ? "Aujourd'hui · " : ""}${d.getDate()} ${MONTHS_FR_SHORT[d.getMonth()]}</span>
           </div>
           <button type="button" class="week-add-btn" data-add-date="${iso}" title="Ajouter le ${iso}">+</button>
         </div>
