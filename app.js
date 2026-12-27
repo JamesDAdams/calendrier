@@ -870,13 +870,6 @@
       render();
     });
 
-    const addBtn = document.getElementById("btn-add-event");
-    if (addBtn) {
-      addBtn.addEventListener("click", () => {
-        openFormModal({ date: toIso(state.cursorDate) });
-      });
-    }
-
     document.getElementById("day-modal-add").addEventListener("click", () => {
       closeModal("day-modal");
       openFormModal({ date: state.activeDayIso || toIso(new Date()) });
