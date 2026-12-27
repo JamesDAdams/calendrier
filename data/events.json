@@ -1,0 +1,3034 @@
+{
+  "version": 1,
+  "title": "Mon Calendrier Perso",
+  "subtitle": "Ferme • Collecte des déchets • Cinéma UGC",
+  "timezone": "Europe/Paris",
+  "lastUpdated": "2026-12-27T14:56:00+01:00",
+  "updatedBy": "Synchronisation UGC Culte (regroupée par film + affiches & VOSTF/VF)",
+  "categories": [
+    {
+      "id": "ferme",
+      "label": "Ferme (viande)",
+      "color": "#b45309",
+      "bg": "#fef3c7",
+      "darkBg": "#451a03",
+      "icon": "🥩"
+    },
+    {
+      "id": "dechets_om",
+      "label": "Ordures ménagères",
+      "color": "#475569",
+      "darkColor": "#cbd5e1",
+      "bg": "#e2e8f0",
+      "darkBg": "#1e293b",
+      "icon": "🗑️"
+    },
+    {
+      "id": "dechets_jaune",
+      "label": "Recyclables (bac jaune)",
+      "color": "#ca8a04",
+      "bg": "#fef9c3",
+      "darkBg": "#422006",
+      "icon": "♻️"
+    },
+    {
+      "id": "dechets_encombrants",
+      "label": "Encombrants",
+      "color": "#7e22ce",
+      "bg": "#f3e8ff",
+      "darkBg": "#3b0764",
+      "icon": "🛋️"
+    },
+    {
+      "id": "dechets_vegetaux",
+      "label": "Végétaux",
+      "color": "#15803d",
+      "bg": "#dcfce7",
+      "darkBg": "#052e16",
+      "icon": "🌿"
+    },
+    {
+      "id": "cinema",
+      "label": "Cinéma UGC",
+      "color": "#e11d48",
+      "bg": "#ffe4e6",
+      "darkBg": "#4c0519",
+      "icon": "🎬"
+    },
+    {
+      "id": "perso",
+      "label": "Perso / Ajouté",
+      "color": "#2563eb",
+      "bg": "#dbeafe",
+      "darkBg": "#172554",
+      "icon": "📌"
+    },
+    {
+      "id": "ferie",
+      "label": "Jours fériés",
+      "color": "#0e7490",
+      "bg": "#cffafe",
+      "darkBg": "#083344",
+      "icon": "🇫🇷"
+    }
+  ],
+  "events": [
+    {
+      "id": "ferme-2026-11-06",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-11-06",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2026-11-07",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-11-07",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2026-11-08",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-11-08",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2026-12-18",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-12-18",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2026-12-19",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-12-19",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2026-12-20",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2026-12-20",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2026-12-29",
+      "title": "Ordures ménagères",
+      "date": "2026-12-29",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (lundi 28 déc.) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-01-01",
+      "title": "Jour de l'An",
+      "date": "2027-01-01",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "ugc-2027-01-03-sur-la-route-de-madison",
+      "title": "Sur la Route de Madison",
+      "date": "2027-01-03",
+      "allDay": false,
+      "startTime": "18:00",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De Clint Eastwood • Comédie, Comédie Dramatique, Drame, Fantastique • 2h15 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_sur_la_route_de_madison_2610.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "2610",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/10/2610/fr/poster/large/19255615_white_3645.jpg",
+        "director": "Clint Eastwood",
+        "releaseDate": "08 août 1995",
+        "genres": "Comédie, Comédie Dramatique, Drame, Fantastique",
+        "duration": "2h15"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "18:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211583",
+          "filmUrl": "https://www.ugc.fr/film_sur_la_route_de_madison_2610.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:36",
+          "room": "Salle 7"
+        }
+      ]
+    },
+    {
+      "id": "om-2027-01-05",
+      "title": "Ordures ménagères",
+      "date": "2027-01-05",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (04/01) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ugc-2027-01-05-gran-torino",
+      "title": "Gran Torino",
+      "date": "2027-01-05",
+      "allDay": false,
+      "startTime": "20:30",
+      "category": "cinema",
+      "location": "C2L Poissy, UGC Plaisir",
+      "description": "De Clint Eastwood • Thriller, Drame, Policier • 1h56 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_gran_torino_7653.html?cinemaId=54",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "7653",
+        "label": "Rétrospective",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/53/7653/fr/poster/large/19057560_white_22.jpg",
+        "director": "Clint Eastwood",
+        "releaseDate": "25 février 2009",
+        "genres": "Thriller, Drame, Policier",
+        "duration": "1h56"
+      },
+      "screenings": [
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "20:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145458",
+          "filmUrl": "https://www.ugc.fr/film_gran_torino_7653.html?cinemaId=54",
+          "label": "Rétrospective",
+          "version": "VOSTF",
+          "endTime": "22:47",
+          "room": "Salle 2"
+        },
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "20:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211584",
+          "filmUrl": "https://www.ugc.fr/film_gran_torino_7653.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "22:47",
+          "room": "Salle 7"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-07-lord-of-war",
+      "title": "Lord of War",
+      "date": "2027-01-07",
+      "allDay": false,
+      "startTime": "19:30",
+      "category": "cinema",
+      "location": "UGC Plaisir, C2L Poissy",
+      "description": "De Andrew Niccol • Drame • 2h02 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_lord_of_war_6156.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "6156",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/56/6156/fr/poster/large/18458444_white_0.jpg",
+        "director": "Andrew Niccol",
+        "releaseDate": "04 janvier 2006",
+        "genres": "Drame",
+        "duration": "2h02"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "19:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211093",
+          "filmUrl": "https://www.ugc.fr/film_lord_of_war_6156.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "21:50",
+          "room": "Salle 2"
+        },
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "20:15",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145223",
+          "filmUrl": "https://www.ugc.fr/film_lord_of_war_6156.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "22:38",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "ferme-2027-01-08",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-01-08",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ugc-2027-01-08-million-dollar-baby",
+      "title": "Million Dollar Baby",
+      "date": "2027-01-08",
+      "allDay": false,
+      "startTime": "20:30",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De Clint Eastwood • Thriller, Drame, Policier • 2h12 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_million_dollar_baby_5827.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "5827",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/27/5827/fr/poster/large/18409541_white_0.jpg",
+        "director": "Clint Eastwood",
+        "releaseDate": "23 mars 2005",
+        "genres": "Thriller, Drame, Policier",
+        "duration": "2h12"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "20:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211588",
+          "filmUrl": "https://www.ugc.fr/film_million_dollar_baby_5827.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "23:03",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "ferme-2027-01-09",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-01-09",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ugc-2027-01-09-la-vie-est-belle",
+      "title": "La Vie est Belle",
+      "date": "2027-01-09",
+      "allDay": false,
+      "startTime": "18:00",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De Frank Capra • Comédie, Aventure, Animation • 2h09 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_la_vie_est_belle_1394.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "1394",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/94/1394/fr/poster/large/c46930fc64babca03dd65d2ab4c76dd8_white_9.jpg",
+        "director": "Frank Capra",
+        "releaseDate": "28 juillet 1948",
+        "genres": "Comédie, Aventure, Animation",
+        "duration": "2h09"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "18:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211094",
+          "filmUrl": "https://www.ugc.fr/film_la_vie_est_belle_1394.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:27",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "ferme-2027-01-10",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-01-10",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ugc-2027-01-10-la-vie-est-belle",
+      "title": "La Vie est Belle",
+      "date": "2027-01-10",
+      "allDay": false,
+      "startTime": "17:30",
+      "category": "cinema",
+      "location": "C2L Poissy",
+      "description": "De Frank Capra • Comédie, Aventure, Animation • 2h09 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_la_vie_est_belle_1394.html?cinemaId=54",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "1394",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/94/1394/fr/poster/large/c46930fc64babca03dd65d2ab4c76dd8_white_9.jpg",
+        "director": "Frank Capra",
+        "releaseDate": "28 juillet 1948",
+        "genres": "Comédie, Aventure, Animation",
+        "duration": "2h09"
+      },
+      "screenings": [
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "17:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145224",
+          "filmUrl": "https://www.ugc.fr/film_la_vie_est_belle_1394.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:00",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "om-2027-01-12",
+      "title": "Ordures ménagères",
+      "date": "2027-01-12",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (11/01) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-01-14",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-01-14",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S2). Sortir le bac jaune la veille au soir (13/01) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ugc-2027-01-14-lost-in-translation",
+      "title": "Lost in Translation",
+      "date": "2027-01-14",
+      "allDay": false,
+      "startTime": "19:45",
+      "category": "cinema",
+      "location": "UGC Plaisir, C2L Poissy",
+      "description": "De Sofia Coppola • Romance, Drame, Guerre • 1h42 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_lost_in_translation_5305.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "5305",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/05/5305/fr/poster/large/18365406_white_0.jpg",
+        "director": "Sofia Coppola",
+        "releaseDate": "07 janvier 2004",
+        "genres": "Romance, Drame, Guerre",
+        "duration": "1h42"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "19:45",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211281",
+          "filmUrl": "https://www.ugc.fr/film_lost_in_translation_5305.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "21:47",
+          "room": "Salle 2"
+        },
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "20:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145317",
+          "filmUrl": "https://www.ugc.fr/film_lost_in_translation_5305.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "22:33",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-16-the-social-network",
+      "title": "The Social Network",
+      "date": "2027-01-16",
+      "allDay": false,
+      "startTime": "18:00",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De David Fincher • Aventure, Drame, Animation • 2h01 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_the_social_network_8400.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "8400",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/00/8400/fr/poster/large/19534550_white_671.jpg",
+        "director": "David Fincher",
+        "releaseDate": "13 octobre 2010",
+        "genres": "Aventure, Drame, Animation",
+        "duration": "2h01"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "18:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211282",
+          "filmUrl": "https://www.ugc.fr/film_the_social_network_8400.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:21",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-17-the-social-network",
+      "title": "The Social Network",
+      "date": "2027-01-17",
+      "allDay": false,
+      "startTime": "17:30",
+      "category": "cinema",
+      "location": "C2L Poissy",
+      "description": "De David Fincher • Aventure, Drame, Animation • 2h01 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_the_social_network_8400.html?cinemaId=54",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "8400",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/00/8400/fr/poster/large/19534550_white_671.jpg",
+        "director": "David Fincher",
+        "releaseDate": "13 octobre 2010",
+        "genres": "Aventure, Drame, Animation",
+        "duration": "2h01"
+      },
+      "screenings": [
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "17:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145318",
+          "filmUrl": "https://www.ugc.fr/film_the_social_network_8400.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "19:52",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "om-2027-01-19",
+      "title": "Ordures ménagères",
+      "date": "2027-01-19",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (18/01) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ugc-2027-01-21-laurence-anyways",
+      "title": "Laurence Anyways",
+      "date": "2027-01-21",
+      "allDay": false,
+      "startTime": "19:30",
+      "category": "cinema",
+      "location": "C2L Poissy, UGC Plaisir",
+      "description": "De Xavier Dolan • Drame • 2h48 • VF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_laurence_anyways_9125.html?cinemaId=54",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vf"
+      ],
+      "movie": {
+        "filmId": "9125",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/25/9125/fr/poster/large/20138436_white_6.jpg",
+        "director": "Xavier Dolan",
+        "releaseDate": "18 juillet 2012",
+        "genres": "Drame",
+        "duration": "2h48"
+      },
+      "screenings": [
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "19:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145319",
+          "filmUrl": "https://www.ugc.fr/film_laurence_anyways_9125.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VF",
+          "endTime": "22:39",
+          "room": "Salle 4"
+        },
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "20:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211283",
+          "filmUrl": "https://www.ugc.fr/film_laurence_anyways_9125.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VF",
+          "endTime": "23:08",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-23-premier-contact-arrival",
+      "title": "Premier Contact (Arrival)",
+      "date": "2027-01-23",
+      "allDay": false,
+      "startTime": "18:00",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De Denis Villeneuve • Action, Science Fiction, Guerre • 1h57 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_premier_contact_arrival_11336.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "11336",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/36/11336/fr/poster/large/414639_white_13.jpg",
+        "director": "Denis Villeneuve",
+        "releaseDate": "07 décembre 2016",
+        "genres": "Action, Science Fiction, Guerre",
+        "duration": "1h57"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "18:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211284",
+          "filmUrl": "https://www.ugc.fr/film_premier_contact_arrival_11336.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:17",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "om-2027-01-26",
+      "title": "Ordures ménagères",
+      "date": "2027-01-26",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (25/01) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-01-28",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-01-28",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S4). Sortir le bac jaune la veille au soir (27/01) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ugc-2027-01-28-infernal-affairs",
+      "title": "Infernal Affairs",
+      "date": "2027-01-28",
+      "allDay": false,
+      "startTime": "19:45",
+      "category": "cinema",
+      "location": "UGC Plaisir, C2L Poissy",
+      "description": "De Alan Mak, Andrew Lau • Romance, Drame, Guerre • 1h37 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_infernal_affairs_5605.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "5605",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/05/5605/fr/poster/large/3149218_white_4055.jpg",
+        "director": "Alan Mak, Andrew Lau",
+        "releaseDate": "01 septembre 2004",
+        "genres": "Romance, Drame, Guerre",
+        "duration": "1h37"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "19:45",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211285",
+          "filmUrl": "https://www.ugc.fr/film_infernal_affairs_5605.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "21:42",
+          "room": "Salle 2"
+        },
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "20:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145321",
+          "filmUrl": "https://www.ugc.fr/film_infernal_affairs_5605.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "22:28",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-30-get-out",
+      "title": "Get Out",
+      "date": "2027-01-30",
+      "allDay": false,
+      "startTime": "18:00",
+      "category": "cinema",
+      "location": "UGC Plaisir",
+      "description": "De Jordan Peele • Erotique, Thriller, Drame • 1h44 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_get_out_11561.html?cinemaId=55",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "11561",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/61/11561/fr/poster/large/487327_white_9.jpg",
+        "director": "Jordan Peele",
+        "releaseDate": "03 mai 2017",
+        "genres": "Erotique, Thriller, Drame",
+        "duration": "1h44"
+      },
+      "screenings": [
+        {
+          "cinema": "UGC Plaisir",
+          "startTime": "18:00",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330720211286",
+          "filmUrl": "https://www.ugc.fr/film_get_out_11561.html?cinemaId=55",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "20:04",
+          "room": "Salle 2"
+        }
+      ]
+    },
+    {
+      "id": "ugc-2027-01-31-get-out",
+      "title": "Get Out",
+      "date": "2027-01-31",
+      "allDay": false,
+      "startTime": "17:30",
+      "category": "cinema",
+      "location": "C2L Poissy",
+      "description": "De Jordan Peele • Erotique, Thriller, Drame • 1h44 • VOSTF",
+      "sourceId": "ugc-ressorties",
+      "sourceUrl": "https://www.ugc.fr/film_get_out_11561.html?cinemaId=54",
+      "tags": [
+        "culte",
+        "ressortie",
+        "ugc",
+        "vostf"
+      ],
+      "movie": {
+        "filmId": "11561",
+        "label": "Sélection UGC Culte",
+        "posterUrl": "https://www.ugc.fr/dynamique/films/61/11561/fr/poster/large/487327_white_9.jpg",
+        "director": "Jordan Peele",
+        "releaseDate": "03 mai 2017",
+        "genres": "Erotique, Thriller, Drame",
+        "duration": "1h44"
+      },
+      "screenings": [
+        {
+          "cinema": "C2L Poissy",
+          "startTime": "17:30",
+          "bookingUrl": "https://www.ugc.fr/reservationSeances.html?id=330710145322",
+          "filmUrl": "https://www.ugc.fr/film_get_out_11561.html?cinemaId=54",
+          "label": "Sélection UGC Culte",
+          "version": "VOSTF",
+          "endTime": "19:35",
+          "room": "Salle 4"
+        }
+      ]
+    },
+    {
+      "id": "om-2027-02-02",
+      "title": "Ordures ménagères",
+      "date": "2027-02-02",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (01/02) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-02-05",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-02-05",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-02-06",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-02-06",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-02-07",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-02-07",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-02-09",
+      "title": "Ordures ménagères",
+      "date": "2027-02-09",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (08/02) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-02-11",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-02-11",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S6). Sortir le bac jaune la veille au soir (10/02) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-02-16",
+      "title": "Ordures ménagères",
+      "date": "2027-02-16",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (15/02) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "enc-2027-02-23",
+      "title": "Encombrants",
+      "date": "2027-02-23",
+      "allDay": true,
+      "category": "dechets_encombrants",
+      "description": "Sortir vos encombrants devant chez vous la veille au soir (22/02) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "encombrants",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-02-23",
+      "title": "Ordures ménagères",
+      "date": "2027-02-23",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (22/02) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-02-25",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-02-25",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S8). Sortir le bac jaune la veille au soir (24/02) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-03-02",
+      "title": "Ordures ménagères",
+      "date": "2027-03-02",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (01/03) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-03-05",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-03-05",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-03-06",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-03-06",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-03-07",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-03-07",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-03-09",
+      "title": "Ordures ménagères",
+      "date": "2027-03-09",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (08/03) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-03-11",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-03-11",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S10). Sortir le bac jaune la veille au soir (10/03) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-03-16",
+      "title": "Ordures ménagères",
+      "date": "2027-03-16",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (15/03) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-03-22",
+      "title": "Déchets végétaux",
+      "date": "2027-03-22",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S12). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "enc-2027-03-23",
+      "title": "Encombrants",
+      "date": "2027-03-23",
+      "allDay": true,
+      "category": "dechets_encombrants",
+      "description": "Sortir vos encombrants devant chez vous la veille au soir (22/03) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "encombrants",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-03-23",
+      "title": "Ordures ménagères",
+      "date": "2027-03-23",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (22/03) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-03-25",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-03-25",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S12). Sortir le bac jaune la veille au soir (24/03) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-03-29",
+      "title": "Lundi de Pâques",
+      "date": "2027-03-29",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "om-2027-03-30",
+      "title": "Ordures ménagères",
+      "date": "2027-03-30",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (29/03) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-04-02",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-04-02",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-04-03",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-04-03",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-04-04",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-04-04",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "veg-2027-04-05",
+      "title": "Déchets végétaux",
+      "date": "2027-04-05",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S14). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-04-06",
+      "title": "Ordures ménagères",
+      "date": "2027-04-06",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (05/04) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-04-08",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-04-08",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S14). Sortir le bac jaune la veille au soir (07/04) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-04-13",
+      "title": "Ordures ménagères",
+      "date": "2027-04-13",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (12/04) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-04-19",
+      "title": "Déchets végétaux",
+      "date": "2027-04-19",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S16). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-04-20",
+      "title": "Ordures ménagères",
+      "date": "2027-04-20",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (19/04) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-04-22",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-04-22",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S16). Sortir le bac jaune la veille au soir (21/04) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-04-27",
+      "title": "Ordures ménagères",
+      "date": "2027-04-27",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (26/04) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-05-01",
+      "title": "Fête du Travail",
+      "date": "2027-05-01",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "veg-2027-05-03",
+      "title": "Déchets végétaux",
+      "date": "2027-05-03",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S18). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-05-04",
+      "title": "Ordures ménagères",
+      "date": "2027-05-04",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (03/05) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-05-06",
+      "title": "Ascension",
+      "date": "2027-05-06",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France. Pas de collecte de bac jaune prévue ce jeudi sur le calendrier PDF GPSEO 2027.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "ferie-2027-05-08",
+      "title": "Victoire 1945",
+      "date": "2027-05-08",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "om-2027-05-11",
+      "title": "Ordures ménagères",
+      "date": "2027-05-11",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (10/05) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-05-17",
+      "title": "Déchets végétaux",
+      "date": "2027-05-17",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S20). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "ferie-2027-05-17",
+      "title": "Lundi de Pentecôte",
+      "date": "2027-05-17",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "enc-2027-05-18",
+      "title": "Encombrants",
+      "date": "2027-05-18",
+      "allDay": true,
+      "category": "dechets_encombrants",
+      "description": "Sortir vos encombrants devant chez vous la veille au soir (17/05) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "encombrants",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-05-18",
+      "title": "Ordures ménagères",
+      "date": "2027-05-18",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (17/05) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-05-20",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-05-20",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S20). Sortir le bac jaune la veille au soir (19/05) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-05-25",
+      "title": "Ordures ménagères",
+      "date": "2027-05-25",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (24/05) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-05-31",
+      "title": "Déchets végétaux",
+      "date": "2027-05-31",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S22). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-06-01",
+      "title": "Ordures ménagères",
+      "date": "2027-06-01",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (31/05) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-06-03",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-06-03",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S22). Sortir le bac jaune la veille au soir (02/06) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-06-04",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-06-04",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-06-05",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-06-05",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-06-06",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-06-06",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-06-08",
+      "title": "Ordures ménagères",
+      "date": "2027-06-08",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (07/06) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-06-14",
+      "title": "Déchets végétaux",
+      "date": "2027-06-14",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S24). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-06-15",
+      "title": "Ordures ménagères",
+      "date": "2027-06-15",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (14/06) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-06-17",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-06-17",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S24). Sortir le bac jaune la veille au soir (16/06) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-06-22",
+      "title": "Ordures ménagères",
+      "date": "2027-06-22",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (21/06) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-06-28",
+      "title": "Déchets végétaux",
+      "date": "2027-06-28",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S26). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-06-29",
+      "title": "Ordures ménagères",
+      "date": "2027-06-29",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (28/06) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-07-01",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-07-01",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S26). Sortir le bac jaune la veille au soir (30/06) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-07-02",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-07-02",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-07-03",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-07-03",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-07-04",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-07-04",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-07-06",
+      "title": "Ordures ménagères",
+      "date": "2027-07-06",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (05/07) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-07-12",
+      "title": "Déchets végétaux",
+      "date": "2027-07-12",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S28). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-07-13",
+      "title": "Ordures ménagères",
+      "date": "2027-07-13",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (12/07) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-07-14",
+      "title": "Fête nationale",
+      "date": "2027-07-14",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "rec-2027-07-15",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-07-15",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S28). Sortir le bac jaune la veille au soir (14/07) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-07-20",
+      "title": "Ordures ménagères",
+      "date": "2027-07-20",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (19/07) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-07-26",
+      "title": "Déchets végétaux",
+      "date": "2027-07-26",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S30). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-07-27",
+      "title": "Ordures ménagères",
+      "date": "2027-07-27",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (26/07) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-07-29",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-07-29",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S30). Sortir le bac jaune la veille au soir (28/07) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-08-03",
+      "title": "Ordures ménagères",
+      "date": "2027-08-03",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (02/08) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-08-09",
+      "title": "Déchets végétaux",
+      "date": "2027-08-09",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S32). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-08-10",
+      "title": "Ordures ménagères",
+      "date": "2027-08-10",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (09/08) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-08-12",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-08-12",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S32). Sortir le bac jaune la veille au soir (11/08) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-08-15",
+      "title": "Assomption",
+      "date": "2027-08-15",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "om-2027-08-17",
+      "title": "Ordures ménagères",
+      "date": "2027-08-17",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (16/08) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-08-23",
+      "title": "Déchets végétaux",
+      "date": "2027-08-23",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S34). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "enc-2027-08-24",
+      "title": "Encombrants",
+      "date": "2027-08-24",
+      "allDay": true,
+      "category": "dechets_encombrants",
+      "description": "Sortir vos encombrants devant chez vous la veille au soir (23/08) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "encombrants",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-08-24",
+      "title": "Ordures ménagères",
+      "date": "2027-08-24",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (23/08) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-08-26",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-08-26",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S34). Sortir le bac jaune la veille au soir (25/08) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-08-31",
+      "title": "Ordures ménagères",
+      "date": "2027-08-31",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (30/08) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-09-03",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-09-03",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-09-04",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-09-04",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-09-05",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-09-05",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "veg-2027-09-06",
+      "title": "Déchets végétaux",
+      "date": "2027-09-06",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S36). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-09-07",
+      "title": "Ordures ménagères",
+      "date": "2027-09-07",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (06/09) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-09-09",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-09-09",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S36). Sortir le bac jaune la veille au soir (08/09) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-09-14",
+      "title": "Ordures ménagères",
+      "date": "2027-09-14",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (13/09) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-09-20",
+      "title": "Déchets végétaux",
+      "date": "2027-09-20",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S38). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-09-21",
+      "title": "Ordures ménagères",
+      "date": "2027-09-21",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (20/09) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-09-23",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-09-23",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S38). Sortir le bac jaune la veille au soir (22/09) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-09-28",
+      "title": "Ordures ménagères",
+      "date": "2027-09-28",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (27/09) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-10-01",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-10-01",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-10-02",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-10-02",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-10-03",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-10-03",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "veg-2027-10-04",
+      "title": "Déchets végétaux",
+      "date": "2027-10-04",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S40). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-10-05",
+      "title": "Ordures ménagères",
+      "date": "2027-10-05",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (04/10) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-10-07",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-10-07",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S40). Sortir le bac jaune la veille au soir (06/10) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-10-12",
+      "title": "Ordures ménagères",
+      "date": "2027-10-12",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (11/10) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-10-18",
+      "title": "Déchets végétaux",
+      "date": "2027-10-18",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S42). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-10-19",
+      "title": "Ordures ménagères",
+      "date": "2027-10-19",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (18/10) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-10-21",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-10-21",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S42). Sortir le bac jaune la veille au soir (20/10) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-10-26",
+      "title": "Ordures ménagères",
+      "date": "2027-10-26",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (25/10) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-11-01",
+      "title": "Déchets végétaux",
+      "date": "2027-11-01",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S44). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "ferie-2027-11-01",
+      "title": "Toussaint",
+      "date": "2027-11-01",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "om-2027-11-02",
+      "title": "Ordures ménagères",
+      "date": "2027-11-02",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (01/11) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-11-04",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-11-04",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S44). Sortir le bac jaune la veille au soir (03/11) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-11-05",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-11-05",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-11-06",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-11-06",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-11-07",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-11-07",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-11-09",
+      "title": "Ordures ménagères",
+      "date": "2027-11-09",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (08/11) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-11-11",
+      "title": "Armistice 1918",
+      "date": "2027-11-11",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "veg-2027-11-15",
+      "title": "Déchets végétaux",
+      "date": "2027-11-15",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S46). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-11-16",
+      "title": "Ordures ménagères",
+      "date": "2027-11-16",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (15/11) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-11-18",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-11-18",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S46). Sortir le bac jaune la veille au soir (17/11) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "enc-2027-11-23",
+      "title": "Encombrants",
+      "date": "2027-11-23",
+      "allDay": true,
+      "category": "dechets_encombrants",
+      "description": "Sortir vos encombrants devant chez vous la veille au soir (22/11) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "encombrants",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-11-23",
+      "title": "Ordures ménagères",
+      "date": "2027-11-23",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (22/11) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "veg-2027-11-29",
+      "title": "Déchets végétaux",
+      "date": "2027-11-29",
+      "allDay": true,
+      "category": "dechets_vegetaux",
+      "description": "Semaine paire (S48). Sortir le bac le matin même avant midi.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "jardin",
+        "vegetaux",
+        "gpseo"
+      ]
+    },
+    {
+      "id": "om-2027-11-30",
+      "title": "Ordures ménagères",
+      "date": "2027-11-30",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (29/11) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-12-02",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-12-02",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S48). Sortir le bac jaune la veille au soir (01/12) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-12-07",
+      "title": "Ordures ménagères",
+      "date": "2027-12-07",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (06/12) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "om-2027-12-14",
+      "title": "Ordures ménagères",
+      "date": "2027-12-14",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (13/12) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-12-16",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-12-16",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S50). Sortir le bac jaune la veille au soir (15/12) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferme-2027-12-17",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-12-17",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "13:30",
+      "endTime": "19:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du vendredi : 13h30 – 19h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-12-18",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-12-18",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du samedi : 09h00 – 13h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "ferme-2027-12-19",
+      "title": "Ferme de la Croix Blanche (vente viande)",
+      "date": "2027-12-19",
+      "allDay": false,
+      "category": "ferme",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "location": "La Ferme de la Croix Blanche, Drocourt (78)",
+      "description": "Vente de viande au détail (génisse parthenaise, agneau, porc fermier, veau). Horaires du dimanche : 09h00 – 12h00.",
+      "sourceId": "ferme-croix-blanche",
+      "sourceUrl": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "tags": [
+        "viande",
+        "course"
+      ]
+    },
+    {
+      "id": "om-2027-12-21",
+      "title": "Ordures ménagères",
+      "date": "2027-12-21",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (20/12) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "ferie-2027-12-25",
+      "title": "Noël",
+      "date": "2027-12-25",
+      "allDay": true,
+      "category": "ferie",
+      "description": "Jour férié en France.",
+      "tags": [
+        "ferie"
+      ]
+    },
+    {
+      "id": "om-2027-12-28",
+      "title": "Ordures ménagères",
+      "date": "2027-12-28",
+      "allDay": false,
+      "category": "dechets_om",
+      "description": "Sortir le bac la veille au soir (27/12) à partir de 18h00. Passage en matinée.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": "rec-2027-12-30",
+      "title": "Emballages recyclables (bac jaune)",
+      "date": "2027-12-30",
+      "allDay": false,
+      "category": "dechets_jaune",
+      "description": "Semaine paire (S52). Sortir le bac jaune la veille au soir (29/12) à partir de 18h00.",
+      "sourceId": "gpseo-dechets",
+      "sourceUrl": "https://infos-dechets.gpseo.fr/",
+      "tags": [
+        "poubelle",
+        "recyclage",
+        "gpseo"
+      ],
+      "startTime": "06:00",
+      "endTime": "10:00"
+    }
+  ]
+}

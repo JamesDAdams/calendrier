@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "ferme-croix-blanche",
+      "name": "La Ferme de la Croix Blanche",
+      "category": "ferme",
+      "url": "https://www.la-ferme-de-la-croix-blanche.fr/nos-ventes-au-detail",
+      "frequency": "monthly",
+      "lastUpdated": "2026-12-27T14:42:00+01:00",
+      "nextUpdate": "2027-01-27T08:00:00+01:00",
+      "instructions": "Vérifier les dates des ventes au détail à Drocourt (78). Horaires habituels : vendredi 13h30-19h00, samedi 09h00-13h00, dimanche 09h00-12h00."
+    },
+    {
+      "id": "gpseo-dechets",
+      "name": "Collecte des déchets GPSEO",
+      "category": "dechets_om",
+      "url": "https://infos-dechets.gpseo.fr/",
+      "frequency": "weekly",
+      "lastUpdated": "2026-12-27T14:42:00+01:00",
+      "nextUpdate": "2027-01-03T08:00:00+01:00",
+      "instructions": "Vérifier le calendrier de collecte des déchets GPSEO (ordures ménagères, emballages recyclables semaines paires, encombrants, végétaux) et tout décalage lié aux jours fériés."
+    },
+    {
+      "id": "ugc-ressorties",
+      "name": "UGC — Anciens films / Ressorties (3 cinémas)",
+      "category": "cinema",
+      "url": "https://www.ugc.fr/cinema-ugc-cine-cite-cergy-le-haut.html",
+      "urls": [
+        "https://www.ugc.fr/cinema-ugc-cine-cite-cergy-le-haut.html",
+        "https://www.ugc.fr/cinema-ugc-plaisir.html",
+        "https://www.ugc.fr/cinema-c2l-poissy.html"
+      ],
+      "cinemas": [
+        "UGC Ciné Cité Cergy-le-Haut",
+        "UGC Ciné Cité Plaisir",
+        "UGC C2L Poissy"
+      ],
+      "frequency": "daily",
+      "lastUpdated": "2026-12-27T14:56:00+01:00",
+      "nextUpdate": "2026-12-28T08:00:00+01:00",
+      "instructions": "Récupérer UNIQUEMENT les anciens films qui repassent (ressorties, reprises, copies restaurées, label UGC Culte, rétrospectives/classiques) et UNIQUEMENT dans ces 3 cinémas : UGC Ciné Cité Cergy-le-Haut, UGC Ciné Cité Plaisir et UGC C2L Poissy. Exclure les nouveautés et les films récents (y compris Les Incontournables de l'année passée)."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Calendrier Perso</title>
+  <meta name="description" content="Calendrier statique hebdomadaire et mensuel alimenté quotidiennement par une IA (Ferme, Déchets GPSEO, Cinéma UGC, Perso)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📅</text></svg>" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("calendrier_theme_v1");
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">📅</div>
+        <div>
+          <h1 id="cal-title">Mon Calendrier</h1>
+          <p id="cal-subtitle" class="subtitle">Chargement...</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <label class="search-wrap" aria-label="Rechercher un événement">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Rechercher..." autocomplete="off" />
+        </label>
+
+        <button id="btn-sources" class="btn btn-ghost" type="button" title="Voir les sources et la mise à jour IA">
+          <span>Sources</span>
+        </button>
+
+        <div class="menu-wrap">
+          <button id="btn-export-menu" class="btn btn-ghost" type="button" aria-haspopup="true" aria-expanded="false">
+            <span>Données ▾</span>
+          </button>
+          <div id="export-menu" class="dropdown hidden" role="menu">
+            <button type="button" role="menuitem" id="act-export-json">⬇ Télécharger events.json</button>
+            <button type="button" role="menuitem" id="act-copy-json">📋 Copier les ajouts locaux (JSON)</button>
+            <button type="button" role="menuitem" id="act-import-json">⬆ Importer un JSON</button>
+            <button type="button" role="menuitem" id="act-export-ics">📆 Exporter en .ics (Apple/Google)</button>
+            <hr />
+            <button type="button" role="menuitem" id="act-reset-local" class="danger-text">↺ Effacer mes ajouts locaux</button>
+          </div>
+          <input id="file-import-input" type="file" accept="application/json,.json" hidden />
+        </div>
+
+        <button id="btn-theme" class="btn btn-icon" type="button" title="Changer de thème" aria-label="Changer de thème">🌙</button>
+
+        <button id="btn-add-event" class="btn btn-primary" type="button">
+          <span>+ Ajouter</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Local changes notice -->
+    <div id="local-banner" class="local-banner hidden" role="status">
+      <span id="local-banner-text"></span>
+      <div class="local-banner-actions">
+        <button id="btn-banner-export" class="btn btn-sm btn-primary" type="button">Exporter events.json</button>
+        <button id="btn-banner-dismiss" class="btn btn-sm btn-ghost" type="button">Masquer</button>
+      </div>
+    </div>
+
+    <!-- Error banner (e.g. opened via file://) -->
+    <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+    <!-- Calendar Controls -->
+    <section class="controls">
+      <div class="nav-group">
+        <button id="btn-prev" class="btn btn-icon" type="button" aria-label="Période précédente">‹</button>
+        <button id="btn-today" class="btn btn-ghost" type="button">Aujourd'hui</button>
+        <button id="btn-next" class="btn btn-icon" type="button" aria-label="Période suivante">›</button>
+        <h2 id="period-label" class="period-label">...</h2>
+      </div>
+
+      <div class="view-switcher" role="tablist" aria-label="Mode d'affichage">
+        <button id="view-month" class="tab-btn active" type="button" role="tab" aria-selected="true">Mois</button>
+        <button id="view-week" class="tab-btn" type="button" role="tab" aria-selected="false">Semaine</button>
+      </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="filters-bar" aria-label="Filtrer par catégorie">
+      <div id="category-chips" class="chips"></div>
+      <div class="filter-meta">
+        <button id="btn-filter-all" class="link-btn" type="button">Tout</button>
+        <span class="dot-sep">·</span>
+        <button id="btn-filter-none" class="link-btn" type="button">Aucun</button>
+      </div>
+    </section>
+
+    <!-- Main Calendar Container -->
+    <main id="calendar-root" class="calendar-card" aria-live="polite"></main>
+
+    <!-- Footer meta -->
+    <footer class="footer">
+      <span id="meta-updated">Dernière mise à jour : —</span>
+      <span class="footer-right">
+        Semaines paires indiquées par <span class="parity-badge sample">paire</span> (utile pour le bac jaune &amp; les végétaux).
+      </span>
+    </footer>
+  </div>
+
+  <!-- Day Events Drawer / Modal -->
+  <div id="day-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="day-modal-title">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <div>
+          <h3 id="day-modal-title">Événements du jour</h3>
+          <p id="day-modal-sub" class="modal-sub"></p>
+        </div>
+        <button class="btn btn-icon" type="button" data-close="day-modal" aria-label="Fermer">✕</button>
+      </div>
+      <div id="day-modal-list" class="day-modal-list"></div>
+      <div class="modal-footer">
+        <button id="day-modal-add" class="btn btn-primary" type="button">+ Ajouter un événement ce jour</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event Detail Modal -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div id="detail-modal-dialog" class="modal modal-md">
+      <div class="modal-header">
+        <div class="detail-header-left">
+          <span id="detail-cat-badge" class="cat-badge"></span>
+          <span id="detail-local-badge" class="local-pill hidden">Local</span>
+        </div>
+        <button class="btn btn-icon" type="button" data-close="detail-modal" aria-label="Fermer">✕</button>
+      </div>
+      <div class="detail-body">
+        <h3 id="detail-title"></h3>
+        <div id="detail-meta" class="detail-meta"></div>
+        <p id="detail-desc" class="detail-desc"></p>
+        <div id="detail-tags" class="detail-tags"></div>
+        <a id="detail-source-link" class="source-link hidden" target="_blank" rel="noopener noreferrer">Ouvrir la source ↗</a>
+      </div>
+      <div class="modal-footer detail-footer">
+        <div id="detail-local-actions" class="detail-actions-left hidden">
+          <button id="btn-edit-event" class="btn btn-ghost" type="button">Modifier</button>
+          <button id="btn-delete-event" class="btn btn-danger" type="button">Supprimer</button>
+        </div>
+        <button class="btn btn-ghost" type="button" data-close="detail-modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add / Edit Event Modal -->
+  <div id="form-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="form-modal-title">
+    <form id="event-form" class="modal modal-md">
+      <div class="modal-header">
+        <h3 id="form-modal-title">Ajouter un événement</h3>
+        <button class="btn btn-icon" type="button" data-close="form-modal" aria-label="Fermer">✕</button>
+      </div>
+      <div class="form-body">
+        <input id="f-id" type="hidden" />
+        <label class="field">
+          <span>Titre *</span>
+          <input id="f-title" type="text" required placeholder="Ex : Séance UGC Culte – Blade Runner" />
+        </label>
+
+        <div class="form-row">
+          <label class="field">
+            <span>Catégorie</span>
+            <select id="f-category"></select>
+          </label>
+          <label class="field checkbox-field">
+            <input id="f-all-day" type="checkbox" checked />
+            <span>Journée entière</span>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label class="field">
+            <span>Date de début *</span>
+            <input id="f-date" type="date" required />
+          </label>
+          <label class="field">
+            <span>Date de fin (optionnel)</span>
+            <input id="f-end-date" type="date" />
+          </label>
+        </div>
+
+        <div id="f-times-row" class="form-row hidden">
+          <label class="field">
+            <span>Heure de début</span>
+            <input id="f-start-time" type="time" />
+          </label>
+          <label class="field">
+            <span>Heure de fin</span>
+            <input id="f-end-time" type="time" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Lieu (optionnel)</span>
+          <input id="f-location" type="text" placeholder="Ex : UGC Ciné Cité…" />
+        </label>
+
+        <label class="field">
+          <span>Description / note</span>
+          <textarea id="f-description" rows="3" placeholder="Horaires, détails, rappel…"></textarea>
+        </label>
+
+        <label class="field">
+          <span>Lien source (optionnel)</span>
+          <input id="f-source-url" type="url" placeholder="https://…" />
+        </label>
+
+        <p class="form-hint">
+          Enregistré immédiatement dans ce navigateur (<code>localStorage</code>). Utilisez <strong>Données → Télécharger events.json</strong> pour l'intégrer durablement au dépôt GitHub Pages.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" type="button" data-close="form-modal">Annuler</button>
+        <button class="btn btn-primary" type="submit">Enregistrer</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Sources Modal -->
+  <div id="sources-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sources-title">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 id="sources-title">Sources &amp; mise à jour IA</h3>
+        <button class="btn btn-icon" type="button" data-close="sources-modal" aria-label="Fermer">✕</button>
+      </div>
+      <div id="sources-body" class="sources-body"></div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" type="button" data-close="sources-modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
